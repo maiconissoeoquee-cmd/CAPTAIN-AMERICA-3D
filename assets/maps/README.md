@@ -1,0 +1,1 @@
+# Mapas\n\nA cidade inicial é procedural e está em `src/world/city.js`. Mapas modulares e arquivos GLB de cenário podem ser adicionados aqui.\n

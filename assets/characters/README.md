@@ -1,0 +1,1 @@
+# Personagens\n\nArquivo esperado pelo carregador: `captain-america.glb`. Coloque aqui o GLB do Capitão América fornecido pelo usuário. O arquivo original ainda precisa ser copiado para o repositório; não substitua este README por um modelo inventado.\n\nO arquivo `.blend` recebido é mantido como fonte de trabalho local até ser adicionado ao repositório.\n

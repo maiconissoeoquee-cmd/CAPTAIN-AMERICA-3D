@@ -1,0 +1,1 @@
+# Arquitetura inicial\n\n- `src/main.js`: inicialização Three.js, input, câmera e loop.\n- `src/player/hero.js`: carregamento GLB e fallback provisório.\n- `src/player/shield.js`: escudo procedural acoplado às costas.\n- `src/world/city.js`: geração procedural do mapa urbano.\n- `assets/`: conteúdo binário do jogo, separado por categoria.\n

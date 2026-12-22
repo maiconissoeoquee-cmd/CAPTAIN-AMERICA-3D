@@ -1,0 +1,1 @@
+# Equipamentos\n\nO escudo atual é gerado proceduralmente em `src/player/shield.js` e fica montado nas costas. Adicione aqui o arquivo GLB definitivo do escudo quando disponível. O martelo ainda não tem arquivo 3D confirmado neste repositório.\n

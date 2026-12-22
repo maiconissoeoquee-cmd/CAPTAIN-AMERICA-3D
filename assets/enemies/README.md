@@ -1,0 +1,1 @@
+# Inimigos\n\nPasta reservada para modelos GLB, texturas, rigs e animações dos inimigos. Nenhum inimigo 3D foi integrado ainda.\n

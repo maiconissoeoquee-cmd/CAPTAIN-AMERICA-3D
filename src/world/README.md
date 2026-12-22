@@ -1,0 +1,1 @@
+# Mundo 3D\n\nA cidade inicial é gerada por `city.js`: ruas em cruz, quadras, edifícios, praça central, iluminação e neblina. Esta é a primeira área explorável; não é ainda um mundo aberto final.\n
